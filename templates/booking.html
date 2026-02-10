@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book a Cleaning</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="booking-bg">
+
+<h2>Book a Cleaning Service</h2>
+
+<form method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+
+    <select name="service" required>
+        <option value="">Select Service</option>
+        <option value="Regular">Regular Cleaning</option>
+        <option value="Deep">Deep Cleaning</option>
+        <option value="Move">Move-in / Move-out</option>
+    </select>
+
+    <input type="date" name="date" required>
+
+    <button type="submit">Submit Booking</button>
+</form>
+
+</body>
+</html>

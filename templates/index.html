@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>House Cleaning Services</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="hero">
+    <div class="overlay">
+        <h1>Professional House Cleaning</h1>
+        <p>Reliable, affordable, and trusted cleaning services</p>
+        <a href="/booking" class="btn">Book Now</a>
+    </div>
+</div>
+
+<section class="services">
+    <h2>Our Services</h2>
+    <div class="service-cards">
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/service1.jpg') }}">
+            <p>Regular Cleaning</p>
+        </div>
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/service2.jpg') }}">
+            <p>Deep Cleaning</p>
+        </div>
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/service3.jpg') }}">
+            <p>Move-in / Move-out</p>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
